@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>SH-POC redirect landing</title></head>
+<body>
+<p id="s">SH-POC: landed via OAuth error redirect.</p>
+<script>
+// Harmless PoC: record where we are, then try a no-prompt external protocol launch (Calculator).
+document.getElementById('s').textContent += ' url=' + location.href.split('?')[0] + ' ua=' + navigator.userAgent;
+setTimeout(function(){ location.href = 'ms-calculator:'; }, 1500);
+</script>
+</body></html>
